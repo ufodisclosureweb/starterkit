@@ -78,6 +78,7 @@ The following projects and committees produced large amounts of classified and u
 
 * [Archive of U.S. Congressional Statements & Actions on UAP, with Transparency Ratings](http://www.justinscottsnead.com/archive-of-u-s-congressional-statements-actions-on-uap-with-transparency-ratings/)
 * [Timeline of U.S. Congressional Action on UAP (2007 to Present)](http://www.justinscottsnead.com/timeline-of-u-s-congressional-action-on-uap-2007-to-present/)
+* [U.S. Congressional UAP Hearings Tracker (The Forgotten Files), sourced and updated monthly](https://www.theforgottenfiles.com/tools/uap-hearings-tracker.html)
 
 ## REPORTS
 
